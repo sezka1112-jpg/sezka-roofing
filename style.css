@@ -1,0 +1,81 @@
+.page-container{
+background-image: url(IMAGES/ChatGPT\ Image\ Feb\ 21\,\ 2026\,\ 10_11_42\ PM\ \(1\).png);
+background-attachment: fixed;
+background-size: cover;
+font-family: "Roboto Condensed", sans-serif;
+font-optical-sizing: auto;
+font-weight: weight;
+font-style: normal;
+}
+
+.ttx{
+  color: #101424;
+}
+
+.title-1{
+  text-align: center;
+  color: #FFFFFF;
+  margin-top: 50PX;
+  font-size: 40PX;
+}
+
+.text-1{
+  text-align: center;
+  color: #FFFFFF;
+  font-size: 25PX;
+  word-spacing: 4PX;
+}
+
+.title-2{
+  text-align: center;
+  font-size: 39PX;
+  color:#FFFFFF;
+  margin-top: 55px;
+}
+
+.text-2 h4{
+text-align: center;
+color: #FFFFFF;
+font-size: 25PX;
+margin: 7PX;
+}
+
+.butom-container{
+text-align: center;
+display: flex;
+color: #FFFFFF;
+justify-content: center;
+}
+
+.left-part{
+  margin-right: 40px;
+  padding-right: 40px;
+}
+
+.title-3{
+  font-size: 32px;
+}
+
+.text-3{
+font-size: 25PX;
+word-spacing: 2px;
+}
+
+.right-part{
+margin: 8px;
+}
+
+.button-1{
+  border-radius: 5PX;
+  border: none;
+  padding: 9px 20px 9px 20px;
+  margin: 32px 0 32px 0 ;
+  color: #FFFFFF;
+  background-color: #101424;
+  cursor: pointer;
+}
+
+.contact-buttons{
+  color: #ffffff;
+  text-decoration: none;
+}
